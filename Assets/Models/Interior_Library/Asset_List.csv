@@ -1,0 +1,310 @@
+﻿Folder,Asset,Width X (m),Height Y (m),Depth Z (m),Triangles,Origin,Moving parts (local axes in Unity)
+01_Interior_Doors,Door_Bedroom_Walnut,1.05,2.18,0.22,554,"middle of the wall, bottom center",Leaf: turn Y -100
+01_Interior_Doors,Door_Bathroom_White,1.05,2.18,0.22,606,"middle of the wall, bottom center",Leaf: turn Y -100
+01_Interior_Doors,Door_Living_Dark,1.05,2.18,0.22,1050,"middle of the wall, bottom center",Leaf: turn Y -100
+02_Windows,Window_Bedroom_Double,1.60,1.43,0.18,600,"middle of the wall, bottom center",
+02_Windows,Window_Living_Large,2.50,1.82,0.18,860,"middle of the wall, bottom center",
+02_Windows,Window_Bathroom_Frosted,0.70,0.62,0.12,428,"middle of the wall, bottom center",
+03_Curtains_And_Blinds,Curtain_Beige_Open_Bedroom,2.02,2.43,0.13,1912,"on the wall, bottom center",
+03_Curtains_And_Blinds,Curtain_Gray_Closed_Bedroom,2.06,2.43,0.08,784,"on the wall, bottom center",
+03_Curtains_And_Blinds,Curtain_Sheer_White_Bedroom,2.06,2.43,0.08,784,"on the wall, bottom center",
+03_Curtains_And_Blinds,Curtain_Rod_Bedroom,2.18,0.06,0.11,364,"on the wall, bottom center",
+03_Curtains_And_Blinds,Curtain_Beige_Open_Living,3.03,2.43,0.13,1912,"on the wall, bottom center",
+03_Curtains_And_Blinds,Curtain_Gray_Closed_Living,3.09,2.43,0.08,1168,"on the wall, bottom center",
+03_Curtains_And_Blinds,Curtain_Sheer_White_Living,3.09,2.43,0.08,1168,"on the wall, bottom center",
+03_Curtains_And_Blinds,Curtain_Rod_Living,3.18,0.06,0.11,428,"on the wall, bottom center",
+03_Curtains_And_Blinds,Blind_Roller_Bedroom,1.59,1.53,0.08,210,"on the wall, bottom center",
+03_Curtains_And_Blinds,Blind_Roller_Living,2.49,1.94,0.08,210,"on the wall, bottom center",
+04_Wall_Ceiling_Trims,Skirting_Straight_1m,1.00,0.10,0.02,14,"on the wall, bottom center",
+04_Wall_Ceiling_Trims,Skirting_Corner_Inner,0.10,0.10,0.10,22,"on the wall, bottom center",
+04_Wall_Ceiling_Trims,Skirting_Corner_Outer,0.12,0.10,0.12,22,"on the wall, bottom center",
+04_Wall_Ceiling_Trims,Cornice_Straight_1m,1.00,0.11,0.10,32,on the ceiling,
+04_Wall_Ceiling_Trims,Cornice_Corner_Inner,0.16,0.11,0.16,48,on the ceiling,
+04_Wall_Ceiling_Trims,Cornice_Corner_Outer,0.26,0.11,0.26,48,on the ceiling,
+04_Wall_Ceiling_Trims,Wood_Wall_Trim_Straight_1m,1.00,0.07,0.02,18,"on the wall, bottom center",
+04_Wall_Ceiling_Trims,Wood_Wall_Trim_Corner_Inner,0.10,0.07,0.10,28,"on the wall, bottom center",
+04_Wall_Ceiling_Trims,Wood_Wall_Trim_Corner_Outer,0.12,0.07,0.12,28,"on the wall, bottom center",
+04_Wall_Ceiling_Trims,Ceiling_Border_Straight_1m,1.00,0.09,0.30,20,on the ceiling,
+04_Wall_Ceiling_Trims,Ceiling_Border_Corner_Inner,0.50,0.09,0.50,30,on the ceiling,
+04_Wall_Ceiling_Trims,Ceiling_Border_Square_3m,3.00,0.09,3.00,40,on the ceiling,
+04_Wall_Ceiling_Trims,Door_Threshold_1m,1.00,0.01,0.16,20,bottom center,
+04_Wall_Ceiling_Trims,Wall_Panel_Low_1m,1.00,0.90,0.02,28,"on the wall, bottom center",
+04_Wall_Ceiling_Trims,Wall_Panel_Tall_1m,1.00,2.40,0.02,76,"on the wall, bottom center",
+05_Switches_And_Outlets,Light_Switch_Single,0.09,0.09,0.01,68,"on the wall, bottom center",Rocker_1: turn X -4 to +4
+05_Switches_And_Outlets,Light_Switch_Double,0.09,0.09,0.01,84,"on the wall, bottom center",Rocker_1: turn X -4 to +4; Rocker_2: turn X -4 to +4
+05_Switches_And_Outlets,Light_Switch_Triple,0.09,0.09,0.01,100,"on the wall, bottom center",Rocker_1: turn X -4 to +4; Rocker_2: turn X -4 to +4; Rocker_3: turn X -4 to +4
+05_Switches_And_Outlets,Wall_Socket_Type_G,0.09,0.09,0.01,66,"on the wall, bottom center",Rocker: turn X -4 to +4
+05_Switches_And_Outlets,AC_Control_Panel,0.09,0.12,0.01,254,"on the wall, bottom center",
+05_Switches_And_Outlets,Doorbell_Button,0.09,0.09,0.01,362,"on the wall, bottom center",Button: push Z -0.002 m
+06_Sofa_Set,Sofa_Three_Seat,2.18,0.84,0.91,1326,bottom center,
+06_Sofa_Set,Sofa_Two_Seat,1.56,0.84,0.91,1038,bottom center,
+06_Sofa_Set,Armchair,0.96,0.84,0.91,750,bottom center,
+06_Sofa_Set,Sofa_Corner_L,2.31,0.84,2.31,2096,bottom center,
+06_Sofa_Set,Cushion_Square_Gray,0.45,0.15,0.45,144,bottom center,
+06_Sofa_Set,Cushion_Square_Brown,0.45,0.15,0.45,168,bottom center,
+06_Sofa_Set,Cushion_Long_White,0.55,0.14,0.35,144,bottom center,
+07_Coffee_And_Side_Tables,Coffee_Table_Rectangular,1.20,0.42,0.60,172,bottom center,
+07_Coffee_And_Side_Tables,Coffee_Table_Round,0.80,0.38,0.80,432,bottom center,
+07_Coffee_And_Side_Tables,Side_Table_Square,0.45,0.52,0.45,168,bottom center,
+07_Coffee_And_Side_Tables,Side_Table_Round,0.42,0.52,0.42,464,bottom center,
+07_Coffee_And_Side_Tables,Console_Table_Hallway,1.10,0.78,0.35,448,bottom center,Drawer_Left: slide Z +0.21 m; Drawer_Right: slide Z +0.21 m
+08_TV_And_Media,Television_55_Inch,1.24,0.77,0.25,152,bottom center,
+08_TV_And_Media,TV_Cabinet,1.80,0.50,0.45,498,bottom center,Door_Left: turn Y +100; Door_Right: turn Y -100; Drawer_Bottom: slide Z +0.28 m; Drawer_Top: slide Z +0.28 m
+08_TV_And_Media,Soundbar,0.90,0.06,0.09,90,bottom center,
+08_TV_And_Media,TV_Receiver,0.26,0.04,0.17,222,bottom center,
+08_TV_And_Media,TV_Remote,0.04,0.02,0.17,214,bottom center,
+09_Carpets_And_Rugs,Rug_Large_Beige,3.00,0.01,2.00,46,bottom center,
+09_Carpets_And_Rugs,Rug_Geometric_Gray,2.40,0.01,1.60,46,bottom center,
+09_Carpets_And_Rugs,Carpet_Traditional_Red,3.00,0.01,2.00,46,bottom center,
+09_Carpets_And_Rugs,Rug_Hallway_Runner,0.80,0.01,2.60,46,bottom center,
+10_Decorative_Furniture,Bookshelf_Tall,0.80,1.90,0.30,62,bottom center,
+10_Decorative_Furniture,Bookshelf_Small,0.80,0.90,0.30,44,bottom center,
+10_Decorative_Furniture,Wall_Shelf_Floating,0.90,0.04,0.22,44,"on the wall, bottom center",
+10_Decorative_Furniture,Vase_Floor_Tall,0.28,0.65,0.28,560,bottom center,
+10_Decorative_Furniture,Vase_Small_Ceramic,0.14,0.22,0.14,288,bottom center,
+10_Decorative_Furniture,Bowl_Decorative,0.31,0.08,0.31,336,bottom center,
+10_Decorative_Furniture,Mirror_Wall_Round,0.72,0.72,0.03,396,"on the wall, bottom center",
+10_Decorative_Furniture,Picture_Frame_Small,0.24,0.32,0.02,164,"on the wall, bottom center",
+10_Decorative_Furniture,Picture_Frame_Medium,0.42,0.52,0.02,164,"on the wall, bottom center",
+10_Decorative_Furniture,Picture_Frame_Large,0.60,0.80,0.02,164,"on the wall, bottom center",
+11_Majlis_Seating,Majlis_Seat_2m,2.00,0.22,0.75,20,bottom center,
+11_Majlis_Seating,Majlis_Seat_1m,1.00,0.22,0.75,20,bottom center,
+11_Majlis_Seating,Majlis_Seat_Corner,0.75,0.22,0.75,12,bottom center,
+11_Majlis_Seating,Majlis_Back_Cushion,0.53,0.48,0.21,192,bottom center,
+11_Majlis_Seating,Majlis_Armrest_Cushion,0.28,0.26,0.52,408,bottom center,
+11_Majlis_Seating,Majlis_Serving_Table,0.90,0.32,0.55,316,bottom center,
+12_Arabic_Hospitality,Dallah_Coffee_Pot,0.28,0.29,0.15,982,bottom center,
+12_Arabic_Hospitality,Finjan_Coffee_Cup,0.06,0.05,0.06,272,bottom center,
+12_Arabic_Hospitality,Tea_Glass,0.06,0.09,0.06,480,bottom center,
+12_Arabic_Hospitality,Tea_Kettle_Arabic,0.30,0.17,0.20,790,bottom center,
+12_Arabic_Hospitality,Serving_Tray_Round,0.48,0.04,0.43,664,bottom center,
+12_Arabic_Hospitality,Dates_Bowl,0.22,0.08,0.22,528,bottom center,
+12_Arabic_Hospitality,Dates_Group,0.10,0.05,0.10,704,bottom center,
+12_Arabic_Hospitality,Mabkhara_Incense_Burner,0.10,0.19,0.10,474,bottom center,
+12_Arabic_Hospitality,Tissue_Box_Small,0.21,0.11,0.11,210,bottom center,
+13_Beds,Bed_Single,1.12,1.06,2.15,704,bottom center,
+13_Beds,Bed_Double,1.72,1.06,2.15,832,bottom center,
+13_Beds,Bed_King,1.92,1.06,2.15,960,bottom center,
+13_Beds,Blanket_Single,1.07,0.27,1.60,610,bottom center,
+13_Beds,Blanket_Double,1.67,0.27,1.60,610,bottom center,
+13_Beds,Blanket_King,1.87,0.27,1.60,610,bottom center,
+13_Beds,Pillow_White,0.68,0.16,0.43,144,bottom center,
+13_Beds,Pillow_Gray,0.55,0.14,0.36,144,bottom center,
+14_Bedside_Furniture,Bedside_Table,0.48,0.52,0.43,356,bottom center,Drawer_1: slide Z +0.27 m; Drawer_2: slide Z +0.27 m
+14_Bedside_Furniture,Chest_Of_Drawers,0.80,0.98,0.48,500,bottom center,Drawer_1: slide Z +0.31 m; Drawer_2: slide Z +0.31 m; Drawer_3: slide Z +0.31 m; Drawer_4: slide Z +0.31 m
+14_Bedside_Furniture,Dresser_Wide,1.50,0.78,0.51,686,bottom center,Drawer_1: slide Z +0.33 m; Drawer_2: slide Z +0.33 m; Drawer_3: slide Z +0.33 m; Drawer_4: slide Z +0.33 m; Drawer_5: slide Z +0.33 m; Drawer_6: slide Z +0.33 m
+14_Bedside_Furniture,Dressing_Table_With_Mirror,1.00,1.39,0.44,718,bottom center,Drawer: slide Z +0.25 m
+14_Bedside_Furniture,Dressing_Stool,0.48,0.47,0.38,316,bottom center,
+14_Bedside_Furniture,Bedroom_Bench,1.22,0.47,0.44,476,bottom center,
+15_Wardrobes,Wardrobe_Two_Door_Walnut,1.00,2.20,0.63,230,bottom center,Door_1: turn Y +100; Door_2: turn Y -100
+15_Wardrobes,Wardrobe_Three_Door_Cream,1.50,2.20,0.63,340,bottom center,Door_1: turn Y +100; Door_2: turn Y -100; Door_3: turn Y -100
+16_Desk_And_Study,Study_Desk,1.30,0.75,0.60,218,bottom center,Drawer: slide Z +0.33 m
+16_Desk_And_Study,Office_Chair,0.64,1.13,0.62,1020,bottom center,Seat: turn Y freely
+16_Desk_And_Study,Computer_Monitor,0.55,0.45,0.17,176,bottom center,
+16_Desk_And_Study,Desktop_PC,0.19,0.43,0.42,220,bottom center,
+16_Desk_And_Study,Keyboard,0.44,0.02,0.13,14,bottom center,
+16_Desk_And_Study,Computer_Mouse,0.06,0.04,0.11,232,bottom center,
+16_Desk_And_Study,Laptop_Closed,0.33,0.02,0.23,98,bottom center,
+16_Desk_And_Study,Laptop_Open,0.33,0.23,0.29,132,bottom center,Lid: turn X +106 (closes it)
+16_Desk_And_Study,Mouse_Pad,0.25,0.00,0.21,44,bottom center,
+16_Desk_And_Study,Desk_Lamp_Study,0.16,0.43,0.24,504,bottom center,
+17_Personal_Items,Alarm_Clock_Digital,0.14,0.07,0.06,60,bottom center,
+17_Personal_Items,Smartphone,0.07,0.01,0.15,88,bottom center,
+17_Personal_Items,Smartphone_Charger,0.21,0.04,0.09,374,bottom center,
+17_Personal_Items,Water_Bottle_Reusable,0.07,0.25,0.07,396,bottom center,
+17_Personal_Items,Wristwatch,0.04,0.06,0.06,426,bottom center,
+17_Personal_Items,Wallet,0.11,0.02,0.09,154,bottom center,
+17_Personal_Items,Eyeglasses,0.14,0.04,0.14,552,bottom center,
+17_Personal_Items,Perfume_Bottle_Small,0.04,0.08,0.03,190,bottom center,
+17_Personal_Items,Clothes_Folded,0.30,0.11,0.24,648,bottom center,
+17_Personal_Items,Clothes_Hanger,0.44,0.20,0.01,300,bottom center,
+17_Personal_Items,Slippers_Pair,0.22,0.06,0.27,488,bottom center,
+17_Personal_Items,Backpack,0.34,0.46,0.25,932,bottom center,
+18_Kitchen_Cabinets,Kitchen_Lower_60,0.60,0.86,0.63,124,bottom center,Door: turn Y +100
+18_Kitchen_Cabinets,Kitchen_Lower_120_Double,1.20,0.86,0.63,204,bottom center,Door_Left: turn Y +100; Door_Right: turn Y -100
+18_Kitchen_Cabinets,Kitchen_Lower_60_Drawers,0.60,0.86,0.63,356,bottom center,Drawer_1: slide Z +0.38 m; Drawer_2: slide Z +0.38 m; Drawer_3: slide Z +0.38 m
+18_Kitchen_Cabinets,Kitchen_Lower_Corner_90,0.90,0.86,0.90,214,bottom center,Door: turn Y -100
+18_Kitchen_Cabinets,Kitchen_Upper_60,0.60,0.70,0.38,114,"on the wall, bottom center",Door: turn Y +100
+18_Kitchen_Cabinets,Kitchen_Upper_120_Double,1.20,0.70,0.38,194,"on the wall, bottom center",Door_Left: turn Y +100; Door_Right: turn Y -100
+18_Kitchen_Cabinets,Kitchen_Pantry_Tall_60,0.60,2.20,0.63,228,bottom center,Door: turn Y +100; Door_Upper: turn Y +100
+18_Kitchen_Cabinets,Countertop_60,0.60,0.04,0.62,12,bottom center,
+18_Kitchen_Cabinets,Countertop_120,1.20,0.04,0.62,12,bottom center,
+18_Kitchen_Cabinets,Countertop_Corner_90,0.90,0.04,0.90,20,bottom center,
+18_Kitchen_Cabinets,Countertop_60_Sink,0.60,0.04,0.62,64,bottom center,
+18_Kitchen_Cabinets,Countertop_120_Sink,1.20,0.04,0.62,64,bottom center,
+19_Kitchen_Appliances,Refrigerator,0.75,1.80,0.69,418,bottom center,Door_Freezer: turn Y -100; Door_Fridge: turn Y -100
+19_Kitchen_Appliances,Stove_With_Oven,0.60,0.96,0.65,1436,bottom center,Knob_1: turn Z freely; Knob_2: turn Z freely; Knob_3: turn Z freely; Knob_4: turn Z freely; Knob_5: turn Z freely; Oven_Door: turn X +85
+19_Kitchen_Appliances,Microwave,0.50,0.29,0.40,508,bottom center,Door: turn Y +100
+19_Kitchen_Appliances,Electric_Kettle,0.23,0.23,0.16,610,bottom center,
+19_Kitchen_Appliances,Toaster,0.31,0.19,0.17,240,bottom center,Lever: slide Y -0.045 m
+19_Kitchen_Appliances,Blender_Appliance,0.20,0.36,0.18,468,bottom center,
+19_Kitchen_Appliances,Rice_Cooker,0.27,0.22,0.28,744,bottom center,Lid: turn X -100
+19_Kitchen_Appliances,Extractor_Hood,0.60,0.70,0.50,240,"on the wall, bottom center",
+19_Kitchen_Appliances,Water_Dispenser,0.31,1.31,0.36,750,bottom center,
+20_Kitchen_Sink,Sink_Single,0.54,0.20,0.45,176,on the countertop surface,
+20_Kitchen_Sink,Sink_Double,0.84,0.20,0.45,324,on the countertop surface,
+20_Kitchen_Sink,Faucet_Kitchen_Curved,0.12,0.35,0.21,464,bottom center,Spout: turn Y -60 to +60
+20_Kitchen_Sink,Soap_Dispenser_Kitchen,0.07,0.19,0.08,316,bottom center,
+20_Kitchen_Sink,Dish_Drying_Rack,0.43,0.11,0.31,848,bottom center,
+20_Kitchen_Sink,Kitchen_Sponge,0.10,0.03,0.07,88,bottom center,
+21_Kitchen_Accessories,Plate_Dinner,0.27,0.02,0.27,336,bottom center,
+21_Kitchen_Accessories,Plate_Small,0.19,0.02,0.19,336,bottom center,
+21_Kitchen_Accessories,Bowl_Ceramic,0.15,0.06,0.15,240,bottom center,
+21_Kitchen_Accessories,Drinking_Glass,0.07,0.12,0.07,128,bottom center,
+21_Kitchen_Accessories,Coffee_Mug,0.11,0.10,0.08,276,bottom center,
+21_Kitchen_Accessories,Spoon,0.04,0.01,0.18,148,bottom center,
+21_Kitchen_Accessories,Fork,0.02,0.00,0.19,96,bottom center,
+21_Kitchen_Accessories,Butter_Knife,0.02,0.00,0.20,52,bottom center,
+21_Kitchen_Accessories,Cooking_Pot,0.32,0.18,0.24,724,bottom center,Lid: lift Y +0.15 m
+21_Kitchen_Accessories,Frying_Pan,0.26,0.07,0.44,236,bottom center,
+21_Kitchen_Accessories,Cutting_Board,0.36,0.02,0.24,92,bottom center,
+21_Kitchen_Accessories,Food_Container_Small,0.12,0.06,0.09,86,bottom center,
+21_Kitchen_Accessories,Food_Container_Medium,0.17,0.08,0.13,86,bottom center,
+21_Kitchen_Accessories,Food_Container_Large,0.23,0.11,0.17,86,bottom center,
+21_Kitchen_Accessories,Cereal_Box,0.19,0.28,0.06,340,bottom center,
+21_Kitchen_Accessories,Milk_Carton,0.07,0.24,0.07,86,bottom center,
+21_Kitchen_Accessories,Water_Bottle_Large,0.09,0.31,0.09,360,bottom center,
+21_Kitchen_Accessories,Apple,0.07,0.08,0.07,132,bottom center,
+21_Kitchen_Accessories,Orange,0.07,0.07,0.07,120,bottom center,
+21_Kitchen_Accessories,Fruit_Bowl,0.29,0.14,0.29,1044,bottom center,
+22_Dining_Area,Dining_Table_Rectangular,1.80,0.75,0.90,108,bottom center,
+22_Dining_Area,Dining_Table_Round,1.20,0.75,1.20,772,bottom center,
+22_Dining_Area,Dining_Chair_Wooden,0.44,0.84,0.49,328,bottom center,
+22_Dining_Area,Dining_Chair_Upholstered,0.48,0.91,0.52,528,bottom center,
+22_Dining_Area,Dining_Sideboard,1.50,0.80,0.45,594,bottom center,Door_Left: turn Y +100; Door_Right: turn Y -100; Drawer_1: slide Z +0.28 m; Drawer_2: slide Z +0.28 m; Drawer_3: slide Z +0.28 m
+22_Dining_Area,Table_Centerpiece,0.46,0.47,0.17,692,bottom center,
+23_Bathroom_Fixtures,Toilet_Western,0.41,0.79,0.68,1098,bottom center,Lid: turn X -90; Seat: turn X -90
+23_Bathroom_Fixtures,Bidet_Spray_Shattaf,0.17,0.41,0.09,736,"on the wall, bottom center",
+23_Bathroom_Fixtures,Bathroom_Sink_Cabinet,0.82,0.86,0.51,330,bottom center,Door_Left: turn Y +100; Door_Right: turn Y -100
+23_Bathroom_Fixtures,Faucet_Bathroom,0.05,0.14,0.14,424,bottom center,Handle: turn Y -40 to +40
+23_Bathroom_Fixtures,Mirror_Bathroom,0.70,0.90,0.02,44,"on the wall, bottom center",
+23_Bathroom_Fixtures,Shower_Set,0.33,1.27,0.44,960,"on the wall, bottom center",Knob_Flow: turn X freely; Knob_Temperature: turn X freely
+23_Bathroom_Fixtures,Shower_Glass_Divider,0.90,2.00,0.03,140,bottom center,
+23_Bathroom_Fixtures,Floor_Drain,0.12,0.01,0.12,114,bottom center,
+24_Bathroom_Accessories,Towel_Rack,0.61,0.04,0.08,316,"on the wall, bottom center",
+24_Bathroom_Accessories,Towel_Hanging,0.41,0.56,0.04,230,"on the wall, bottom center",
+24_Bathroom_Accessories,Towel_Folded,0.30,0.09,0.20,324,bottom center,
+24_Bathroom_Accessories,Toilet_Paper_Holder,0.15,0.11,0.13,328,"on the wall, bottom center",
+24_Bathroom_Accessories,Soap_Dispenser_Bathroom,0.07,0.17,0.08,276,bottom center,
+24_Bathroom_Accessories,Toothbrush_Holder,0.07,0.10,0.07,216,bottom center,
+24_Bathroom_Accessories,Toothbrush,0.01,0.02,0.19,128,bottom center,
+24_Bathroom_Accessories,Shampoo_Bottle,0.07,0.21,0.04,336,bottom center,
+24_Bathroom_Accessories,Trash_Bin_Bathroom,0.21,0.27,0.25,528,bottom center,Lid: turn X -100
+24_Bathroom_Accessories,Bath_Mat,0.70,0.01,0.45,80,bottom center,
+24_Bathroom_Accessories,Laundry_Basket,0.43,0.56,0.33,372,bottom center,
+25_Indoor_Lighting,Ceiling_Spotlight_Round,0.10,0.01,0.10,140,on the ceiling,
+25_Indoor_Lighting,Ceiling_Light_Square_Recessed,0.22,0.01,0.22,26,on the ceiling,
+25_Indoor_Lighting,Ceiling_Light_Round,0.40,0.07,0.40,288,on the ceiling,
+25_Indoor_Lighting,Pendant_Dining,0.40,0.98,0.40,848,on the ceiling,
+25_Indoor_Lighting,Chandelier_Living,0.77,0.71,0.68,1584,on the ceiling,
+25_Indoor_Lighting,Wall_Light,0.09,0.26,0.12,186,"on the wall, bottom center",
+25_Indoor_Lighting,Lamp_Bedside,0.26,0.42,0.26,836,bottom center,
+25_Indoor_Lighting,Lamp_Floor,0.49,1.49,0.51,756,bottom center,
+25_Indoor_Lighting,Lamp_Desk_Modern,0.17,0.40,0.30,736,bottom center,
+26_Air_Conditioning,AC_Split_Indoor,0.86,0.29,0.21,164,"on the wall, bottom center",Louver: turn X +40
+26_Air_Conditioning,AC_Window_Unit,0.66,0.43,0.70,668,bottom center,Knob_1: turn Z freely; Knob_2: turn Z freely
+26_Air_Conditioning,AC_Outdoor_Condenser,0.86,0.61,0.36,1078,bottom center,Fan: turn Z freely
+26_Air_Conditioning,AC_Remote,0.05,0.02,0.14,106,bottom center,
+26_Air_Conditioning,Thermostat_Wall,0.09,0.09,0.02,74,"on the wall, bottom center",
+27_Household_Utilities,Washing_Machine,0.60,0.85,0.62,1278,bottom center,Door: turn Y +100; Drawer_Soap: slide Z +0.12 m; Knob_Program: turn Z freely
+27_Household_Utilities,Clothes_Dryer,0.60,0.85,0.62,1208,bottom center,Door: turn Y +100; Knob_Program: turn Z freely
+27_Household_Utilities,Vacuum_Cleaner,0.59,0.93,0.66,1124,bottom center,
+27_Household_Utilities,Mop,0.27,1.32,0.27,668,bottom center,
+27_Household_Utilities,Broom,0.35,1.35,0.07,90,bottom center,
+27_Household_Utilities,Cleaning_Bucket,0.31,0.40,0.30,504,bottom center,Handle: turn X +90
+27_Household_Utilities,Ironing_Board,0.38,0.89,1.21,240,bottom center,
+27_Household_Utilities,Electric_Iron,0.17,0.13,0.34,424,bottom center,
+27_Household_Utilities,Trash_Bin_Plastic,0.27,0.33,0.21,136,bottom center,Lid: lift Y +0.15 m; Flap: turn X -80
+27_Household_Utilities,Breaker_Box_Wall,0.30,0.42,0.09,474,"on the wall, bottom center",Door: turn Y +100
+28_Entrance_Furniture,Shoe_Cabinet,0.82,1.10,0.31,388,bottom center,Flap_1: turn X +38; Flap_2: turn X +38; Flap_3: turn X +38
+28_Entrance_Furniture,Entrance_Bench,1.00,0.46,0.36,264,bottom center,
+28_Entrance_Furniture,Coat_Stand,0.55,1.76,0.55,904,bottom center,
+28_Entrance_Furniture,Key_Holder_Wall,0.33,0.10,0.08,366,"on the wall, bottom center",
+28_Entrance_Furniture,Doormat_Entrance,0.70,0.01,0.45,34,bottom center,
+28_Entrance_Furniture,Sandals_Saudi_Pair,0.22,0.06,0.28,752,bottom center,
+28_Entrance_Furniture,Shoes_Regular_Pair,0.22,0.11,0.29,568,bottom center,
+28_Entrance_Furniture,Umbrella_Stand,0.22,0.51,0.22,440,bottom center,
+28_Entrance_Furniture,Umbrella_Closed,0.10,0.84,0.06,240,bottom center,
+29_Wall_Decorations,Clock_Wall_Round,0.32,0.32,0.03,530,"on the wall, bottom center",Hand_Hour: turn Z freely; Hand_Minute: turn Z freely; Hand_Second: turn Z freely
+29_Wall_Decorations,Clock_Wall_Square,0.28,0.28,0.03,224,"on the wall, bottom center",Hand_Hour: turn Z freely; Hand_Minute: turn Z freely; Hand_Second: turn Z freely
+29_Wall_Decorations,Picture_Landscape_Frame,0.90,0.62,0.02,164,"on the wall, bottom center",
+29_Wall_Decorations,Picture_Portrait_Frame,0.50,0.68,0.02,164,"on the wall, bottom center",
+29_Wall_Decorations,Wall_Art_Triptych_Left,0.40,0.85,0.03,44,"on the wall, bottom center",
+29_Wall_Decorations,Wall_Art_Triptych_Middle,0.40,0.85,0.03,44,"on the wall, bottom center",
+29_Wall_Decorations,Wall_Art_Triptych_Right,0.40,0.85,0.03,44,"on the wall, bottom center",
+29_Wall_Decorations,Wall_Ornament_Geometric,0.62,0.62,0.02,832,"on the wall, bottom center",
+30_Indoor_Plants,Succulent_Desk,0.09,0.09,0.09,512,bottom center,
+30_Indoor_Plants,Palm_Indoor_Tall,1.51,1.93,1.44,2154,bottom center,
+30_Indoor_Plants,Houseplant_Broad_Leaf,0.69,1.02,0.64,1020,bottom center,
+30_Indoor_Plants,Plant_Small_Potted,0.32,0.22,0.31,648,bottom center,
+30_Indoor_Plants,Flowerpot_Cylinder,0.19,0.18,0.19,288,bottom center,
+30_Indoor_Plants,Flowerpot_Classic,0.20,0.16,0.20,484,bottom center,
+30_Indoor_Plants,Flowerpot_Round_On_Legs,0.24,0.30,0.24,468,bottom center,
+31_Household_Clutter,Book_Closed_1,0.11,0.02,0.18,40,bottom center,
+31_Household_Clutter,Book_Closed_2,0.13,0.03,0.20,40,bottom center,
+31_Household_Clutter,Book_Closed_3,0.15,0.02,0.22,40,bottom center,
+31_Household_Clutter,Book_Closed_4,0.17,0.04,0.24,40,bottom center,
+31_Household_Clutter,Book_Closed_5,0.21,0.02,0.28,40,bottom center,
+31_Household_Clutter,Book_Open,0.30,0.02,0.21,76,bottom center,
+31_Household_Clutter,Books_Stack,0.18,0.12,0.25,160,bottom center,
+31_Household_Clutter,Notebook,0.15,0.01,0.21,44,bottom center,
+31_Household_Clutter,Paper_Sheets_Loose,0.28,0.00,0.34,36,bottom center,
+31_Household_Clutter,Envelope_White,0.22,0.00,0.11,24,bottom center,
+31_Household_Clutter,Envelope_Brown,0.23,0.00,0.16,24,bottom center,
+31_Household_Clutter,Cardboard_Box_Small,0.24,0.14,0.18,22,bottom center,
+31_Household_Clutter,Cardboard_Box_Medium,0.40,0.28,0.30,22,bottom center,
+31_Household_Clutter,Cardboard_Box_Large,0.58,0.42,0.42,22,bottom center,
+31_Household_Clutter,Tissue_Box,0.23,0.13,0.12,202,bottom center,
+31_Household_Clutter,Pen_Blue,0.01,0.01,0.14,146,bottom center,
+31_Household_Clutter,Pen_Black,0.01,0.01,0.14,146,bottom center,
+31_Household_Clutter,Pencil_Yellow,0.01,0.01,0.18,70,bottom center,
+31_Household_Clutter,Storage_Basket_Small,0.37,0.18,0.23,332,bottom center,
+31_Household_Clutter,Storage_Container_Plastic,0.45,0.26,0.32,290,bottom center,Lid: lift Y +0.15 m
+31_Household_Clutter,Shopping_Bag_Brown,0.26,0.41,0.13,180,bottom center,
+31_Household_Clutter,Shopping_Bag_White,0.32,0.35,0.15,180,bottom center,
+31_Household_Clutter,Medicine_Box,0.10,0.02,0.05,28,bottom center,
+31_Household_Clutter,Cable_Coiled,0.12,0.02,0.11,648,bottom center,
+31_Household_Clutter,Cable_Loose,0.39,0.01,0.11,394,bottom center,
+32_Keys_And_Locks,Key_House_Round,0.02,0.00,0.07,236,bottom center,
+32_Keys_And_Locks,Key_House_Square,0.02,0.00,0.07,108,bottom center,
+32_Keys_And_Locks,Key_House_Hexagon,0.02,0.00,0.07,124,bottom center,
+32_Keys_And_Locks,Key_Old_Fashioned,0.04,0.01,0.11,680,bottom center,
+32_Keys_And_Locks,Keyring,0.03,0.00,0.08,338,bottom center,
+32_Keys_And_Locks,Padlock_Standard,0.04,0.07,0.02,250,bottom center,Shackle: lift Y +0.012 m
+32_Keys_And_Locks,Padlock_Combination,0.05,0.08,0.02,396,bottom center,Shackle: lift Y +0.012 m; Wheel_1: turn X freely; Wheel_2: turn X freely; Wheel_3: turn X freely; Wheel_4: turn X freely
+32_Keys_And_Locks,Keypad_Small_Digital,0.07,0.12,0.02,616,bottom center,Key_0: push Z -0.0015 m; Key_1: push Z -0.0015 m; Key_2: push Z -0.0015 m; Key_3: push Z -0.0015 m; Key_4: push Z -0.0015 m; Key_5: push Z -0.0015 m; Key_6: push Z -0.0015 m; Key_7: push Z -0.0015 m; Key_8: push Z -0.0015 m; Key_9: push Z -0.0015 m; Key_Hash: push Z -0.0015 m; Key_Star: push Z -0.0015 m
+32_Keys_And_Locks,Keypad_Wall_Mounted,0.09,0.15,0.03,618,"on the wall, bottom center",Key_0: push Z -0.0015 m; Key_1: push Z -0.0015 m; Key_2: push Z -0.0015 m; Key_3: push Z -0.0015 m; Key_4: push Z -0.0015 m; Key_5: push Z -0.0015 m; Key_6: push Z -0.0015 m; Key_7: push Z -0.0015 m; Key_8: push Z -0.0015 m; Key_9: push Z -0.0015 m; Key_Hash: push Z -0.0015 m; Key_Star: push Z -0.0015 m
+32_Keys_And_Locks,Lockbox_Metal,0.25,0.11,0.19,210,bottom center,Lid: turn X -100
+33_Interactive_Containers,Box_Wooden_Small,0.24,0.12,0.16,144,bottom center,Lid: turn X -100
+33_Interactive_Containers,Jewelry_Box_Decorative,0.26,0.16,0.21,334,bottom center,Drawer: slide Z +0.14 m; Lid: turn X -100
+33_Interactive_Containers,Safe_Metal,0.42,0.48,0.43,1288,bottom center,Door: turn Y +100; Dial: turn Z freely; Handle: turn Z freely
+33_Interactive_Containers,Drawer_Cabinet_Small,0.32,0.38,0.29,460,bottom center,Drawer_1: slide Z +0.18 m; Drawer_2: slide Z +0.18 m; Drawer_3: slide Z +0.18 m; Drawer_4: slide Z +0.18 m
+33_Interactive_Containers,Suitcase_Old,0.58,0.16,0.44,664,bottom center,Lid: turn X -100
+33_Interactive_Containers,Wall_Cabinet_Storage,0.42,0.55,0.19,138,"on the wall, bottom center",Door: turn Y +100
+33_Interactive_Containers,Chest_Wooden_Small,0.44,0.25,0.28,350,bottom center,Lid: turn X -90
+34_Mystery_Objects,Flashlight_Handheld,0.05,0.05,0.19,584,bottom center,Switch: slide Z -0.006 m
+34_Mystery_Objects,Radio_Old,0.30,0.21,0.14,562,bottom center,Knob_Tuning: turn Z freely; Knob_Volume: turn Z freely; Needle: slide X -0.04 m
+34_Mystery_Objects,Cassette_Player,0.09,0.12,0.04,410,bottom center,Door: turn X +40
+34_Mystery_Objects,Cassette_Tape,0.10,0.01,0.06,160,bottom center,
+34_Mystery_Objects,Voice_Recorder_Small,0.04,0.02,0.11,206,bottom center,
+34_Mystery_Objects,Desk_Telephone,0.18,0.10,0.22,1140,bottom center,Handset: lift Y +0.15 m
+34_Mystery_Objects,Photograph_Old,0.15,0.00,0.12,14,bottom center,
+34_Mystery_Objects,Letter_Folded,0.21,0.03,0.21,12,bottom center,
+34_Mystery_Objects,Diary_Blank,0.13,0.03,0.18,128,bottom center,Cover: turn Z -175
+34_Mystery_Objects,Notebook_Open,0.30,0.01,0.21,416,bottom center,
+34_Mystery_Objects,Candle_With_Holder,0.14,0.16,0.11,602,bottom center,Flame: switch on and off
+34_Mystery_Objects,Puzzle_Cube_Wooden,0.08,0.08,0.08,1174,bottom center,
+34_Mystery_Objects,Bell_Brass_Small,0.07,0.12,0.07,646,bottom center,Clapper: turn X -20 to +20
+34_Mystery_Objects,Magnifying_Glass,0.09,0.01,0.19,604,bottom center,
+35_Puzzle_Components,Button_Square,0.09,0.09,0.03,374,"on the wall, bottom center",Button: push Z -0.002 m
+35_Puzzle_Components,Button_Round,0.09,0.09,0.03,434,"on the wall, bottom center",Button: push Z -0.002 m
+35_Puzzle_Components,Toggle_Switch,0.06,0.09,0.06,348,"on the wall, bottom center",Toggle: turn X -25 to +25
+35_Puzzle_Components,Lever_Large,0.13,0.26,0.27,494,"on the wall, bottom center",Lever: turn X -55 to +55
+35_Puzzle_Components,Dial_Rotating,0.11,0.11,0.04,932,"on the wall, bottom center",Dial: turn Z freely
+35_Puzzle_Components,Rotary_Switch_4_Positions,0.09,0.09,0.04,628,"on the wall, bottom center",Knob: turn Z freely
+35_Puzzle_Components,Number_Wheel,0.07,0.11,0.06,238,"on the wall, bottom center",Wheel: turn X freely
+35_Puzzle_Components,Indicator_Light,0.05,0.05,0.03,262,"on the wall, bottom center",
+35_Puzzle_Components,Display_Electronic_Small,0.14,0.08,0.02,172,"on the wall, bottom center",
+35_Puzzle_Components,Control_Panel_Metal,0.45,0.32,0.02,202,"on the wall, bottom center",
+35_Puzzle_Components,Puzzle_Tile_Wooden,0.10,0.01,0.10,46,bottom center,
+35_Puzzle_Components,Puzzle_Tile_Socket,0.12,0.02,0.12,28,bottom center,
