@@ -1,3 +1,6 @@
+using System.Collections;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,6 +9,10 @@ public class DoorInteraction : MonoBehaviour
     [SerializeField] private Transform door;
     [SerializeField] private float openAngle = -90f;
     [SerializeField] private float openSpeed = 120f;
+
+    [Tooltip("Leave empty for a regular door.")]
+    [SerializeField] private string destinationScene;
+    [SerializeField, Min(0.01f)] private float fadeDuration = 0.5f;
 
     private bool playerInside;
     private bool isOpen;
@@ -20,10 +27,12 @@ public class DoorInteraction : MonoBehaviour
     private void Update()
     {
         if (playerInside && !isOpen &&
-            Keyboard.current.spaceKey.wasPressedThisFrame)
+            Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             isOpen = true;
             GetComponent<Renderer>().enabled = false;
+            if (!string.IsNullOrWhiteSpace(destinationScene))
+                StartCoroutine(FadeAndLoad());
         }
 
         if (isOpen)
@@ -34,6 +43,31 @@ public class DoorInteraction : MonoBehaviour
                 openSpeed * Time.deltaTime
             );
         }
+    }
+
+    private IEnumerator FadeAndLoad()
+    {
+        var overlay = new GameObject("Door fade", typeof(Canvas));
+        var canvas = overlay.GetComponent<Canvas>();
+        canvas.renderMode = RenderMode.ScreenSpaceOverlay;
+        canvas.sortingOrder = short.MaxValue;
+
+        var black = new GameObject("Black", typeof(Image)).GetComponent<Image>();
+        var rect = black.rectTransform;
+        rect.SetParent(canvas.transform, false);
+        rect.anchorMin = Vector2.zero;
+        rect.anchorMax = Vector2.one;
+        rect.offsetMin = rect.offsetMax = Vector2.zero;
+
+        for (float t = 0; t < fadeDuration; t += Time.unscaledDeltaTime)
+        {
+            black.color = new Color(0, 0, 0, Mathf.SmoothStep(0, 1, t / fadeDuration));
+            yield return null;
+        }
+
+        black.color = Color.black;
+        yield return new WaitForEndOfFrame();
+        SceneManager.LoadSceneAsync(destinationScene, LoadSceneMode.Single);
     }
 
     private void OnTriggerEnter(Collider other)

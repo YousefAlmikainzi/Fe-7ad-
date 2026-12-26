@@ -12262,6 +12262,8 @@ MonoBehaviour:
   door: {fileID: 1816408495}
   openAngle: -5
   openSpeed: 10
+  destinationScene: yourHouse
+  fadeDuration: 0.5
 --- !u!1 &1091552880
 GameObject:
   m_ObjectHideFlags: 0
@@ -24749,6 +24751,8 @@ MonoBehaviour:
   door: {fileID: 705303514}
   openAngle: -90
   openSpeed: 120
+  destinationScene: 
+  fadeDuration: 0.5
 --- !u!1 &2118111148
 GameObject:
   m_ObjectHideFlags: 0
