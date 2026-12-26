@@ -270,7 +270,7 @@ public static class RiyadhStreet {
  public static void Verify(){
   var root=GameObject.Find("07 Street boundary");
   if(!root)return;
-  var walls=root.GetComponentsInChildren<BoxCollider>();
+  var walls=root.GetComponentsInChildren<BoxCollider>();var homeWalls=GameObject.Find("Home walls");if(homeWalls)walls=walls.Concat(homeWalls.GetComponentsInChildren<BoxCollider>()).ToArray();
   Physics.SyncTransforms();
   int misses=0,tests=0;
   foreach(var start in new[]{P(-14,1,0),P(6,1,1),P(6,1,10),P(6,1,19),P(24,1,0),P(-29,1,6),P(29,1,6),P(2,1,20),P(10,1,20)}){
@@ -466,4 +466,69 @@ public static class RiyadhStreet {
   EditorSceneManager.MarkSceneDirty(scene);
   if(EditorSceneManager.SaveScene(scene))Debug.Log($"Orange gate clearance checks: {issues} issues. Closure Z {stop.position.z}, palm {palm.position}");
  }
+
+ [MenuItem("Tools/Set up yellow villa collision")]
+ public static void Home(){
+  var scene=EditorSceneManager.GetActiveScene();
+  if(scene.name!="RiyadhStreet"||Application.isPlaying||GameObject.Find("Home walls"))return;
+  var home=GameObject.Find("Yellow Villa").transform;
+  var all=home.GetComponentsInChildren<Transform>();
+  Transform Find(string n)=>all.Single(t=>t.name==n);
+  var gate=Find("Yellow_StreetDoor");var door=Find("Yellow_HouseDoor");
+  var palm=Find("Palm_Tree");var floor=Find("Courtyard");
+  var front=GameObject.Find("House1 and yellow frontage").transform;
+  if(V.Distance(home.position,P(-6,.118f,16.5f))>.01f)return;
+  var group=Group("Home walls",home);
+  void Wall(string n,float x,float z,float X,float Z){
+   Box(group,n,P((x+X)/2,1.5f,(z+Z)/2),P(X-x,3,Z-z),null);
+  }
+  front.name="House1 frontage";front.position=P(-21.9f,1.85f,6.78f);front.localScale=P(17.2f,4,.44f);
+  Wall("Garage and west gate post",-13.37f,6.66f,-7.44f,7.05f);
+  Wall("East gate post and wall",-5.96f,6.66f,1.56f,7.05f);
+  Wall("West garden wall",-13.35f,6.7f,-13.15f,26.35f);
+  Wall("East garden wall",1.15f,6.7f,1.35f,26.35f);
+  Wall("Rear garden wall",-13.35f,26.15f,1.35f,26.35f);
+  Wall("Front wing",-10.6f,13.3f,-3.6f,17.95f);
+  Wall("West wing",-11.6f,14.9f,-10.6f,22.1f);
+  Wall("West exterior",-10.6f,17.95f,-10.35f,24.5f);
+  Wall("East exterior",-.65f,17.7f,-.4f,24.5f);
+  Wall("Rear exterior",-10.6f,24.25f,-.4f,24.5f);
+  Wall("Left entry jamb",-3.61f,17.65f,-2.64f,17.95f);
+  Wall("Right entry jamb",-1.36f,17.65f,-.4f,17.95f);
+  if(!floor.GetComponent<BoxCollider>())floor.gameObject.AddComponent<BoxCollider>();
+  foreach(var t in new[]{gate,door}){
+   var b=t.GetComponent<MeshFilter>().sharedMesh.bounds;
+   var box=t.gameObject.AddComponent<BoxCollider>();box.center=b.center;box.size=b.size;
+  }
+  var trunk=Group("Trunk collision",palm);trunk.position=palm.position+V.up*1.5f;trunk.rotation=Quaternion.identity;
+  var sc=trunk.lossyScale;trunk.localScale=P(1/Mathf.Abs(sc.x),1/Mathf.Abs(sc.y),1/Mathf.Abs(sc.z));
+  var cap=trunk.gameObject.AddComponent<CapsuleCollider>();cap.radius=.29f;cap.height=3;
+  EditorSceneManager.MarkSceneDirty(scene);
+  if(EditorSceneManager.SaveScene(scene)){EditorSceneManager.OpenScene(scene.path);TestHome();}
+ }
+ [MenuItem("Tools/Test yellow villa doors")]
+ public static void TestHome(){
+  var home=GameObject.Find("Yellow Villa").transform;
+  var parts=home.GetComponentsInChildren<Transform>();var gate=parts.Single(t=>t.name=="Yellow_StreetDoor");var door=parts.Single(t=>t.name=="Yellow_HouseDoor");
+  var g=gate.rotation;var d=door.rotation;
+  bool Blocked(V p)=>Physics.CheckCapsule(p+V.up*.33f,p+V.up*1.4f,.30f,~0,QueryTriggerInteraction.Ignore);
+  Physics.SyncTransforms();
+  bool closed=Blocked(P(-6.7f,.116f,7.07f))&&Blocked(P(-2,.116f,17.85f));
+  int hits=0,holes=0;
+  try{
+   foreach(var t in new[]{gate,door}){
+    var b=t.GetComponent<BoxCollider>();var dir=b.bounds.center.x-t.position.x;
+    t.rotation=Quaternion.AngleAxis(dir>0?-90:90,V.up)*t.rotation;
+   }
+   Physics.SyncTransforms();
+   var route=new[]{P(-6.7f,.116f,5.5f),P(-6.7f,.116f,11.7f),P(-2,.116f,11.7f),P(-2,.116f,20)};
+   for(int k=1;k<route.Length;k++)for(int i=0;i<=100;i++){
+    V p=V.Lerp(route[k-1],route[k],i*.01f);
+    if(Blocked(p)){if(hits++==0)Debug.LogWarning("Home obstruction "+p);}
+    if(!Physics.Raycast(p+V.up*.2f,V.down,.24f))holes++;
+   }
+  }finally{gate.rotation=g;door.rotation=d;Physics.SyncTransforms();}
+  Verify();Debug.Log($"Home check: closed={closed}, open route obstructions={hits}, floor gaps={holes}, gate={gate.position}, door={door.position}");
+ }
+
 }
