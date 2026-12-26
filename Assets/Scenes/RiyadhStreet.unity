@@ -8546,6 +8546,11 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.488, y: 2.289, z: 0.18800001}
   m_Center: {x: -0.744, y: 1.1445, z: 0.024999999}
+--- !u!4 &705303514 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5793540784301623220, guid: 8b638d14e14a1f540aa29b9860629cd0, type: 3}
+  m_PrefabInstance: {fileID: 1811935090}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &717325106
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -12141,13 +12146,14 @@ GameObject:
   - component: {fileID: 1076060497}
   - component: {fileID: 1076060496}
   - component: {fileID: 1076060495}
+  - component: {fileID: 1076060499}
   m_Layer: 0
   m_Name: EnteringPoint2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!65 &1076060495
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12241,6 +12247,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1076060499
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1076060494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cdf0f5f309c62a48b5a3319e5ce84ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorInteraction
+  door: {fileID: 1816408495}
+  openAngle: -5
+  openSpeed: 10
 --- !u!1 &1091552880
 GameObject:
   m_ObjectHideFlags: 0
@@ -19391,7 +19412,7 @@ GameObject:
   - component: {fileID: 1648862747}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -21079,6 +21100,11 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.288, y: 2.329, z: 0.174}
   m_Center: {x: -0.644, y: 1.1645, z: 0.025000002}
+--- !u!4 &1816408495 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8374584707814646370, guid: 8b638d14e14a1f540aa29b9860629cd0, type: 3}
+  m_PrefabInstance: {fileID: 1811935090}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1818159957
 GameObject:
   m_ObjectHideFlags: 0
@@ -24607,13 +24633,14 @@ GameObject:
   - component: {fileID: 2112115369}
   - component: {fileID: 2112115368}
   - component: {fileID: 2112115367}
+  - component: {fileID: 2112115371}
   m_Layer: 0
   m_Name: EnteringPoint1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!65 &2112115367
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -24707,6 +24734,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2112115371
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2112115366}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cdf0f5f309c62a48b5a3319e5ce84ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorInteraction
+  door: {fileID: 705303514}
+  openAngle: -90
+  openSpeed: 120
 --- !u!1 &2118111148
 GameObject:
   m_ObjectHideFlags: 0
