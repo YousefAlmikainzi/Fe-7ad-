@@ -20,6 +20,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/NeighborHouse1.unity
     guid: 6024250abaa6e8e4bab8aa19ace09aae
+  - enabled: 1
+    path: Assets/Scenes/yourHouseGood1.unity
+    guid: 9e1d52386d6d5b24185b0cbbd7564e3a
+  - enabled: 1
+    path: Assets/Scenes/yourHouseBad1.unity
+    guid: dd5986fca88cc1748b586c5d6fd69f8e
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
