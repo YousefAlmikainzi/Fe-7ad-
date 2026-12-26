@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/yourHouse.unity
     guid: 0d60d0b584743cc40838369a8a8ab8bd
+  - enabled: 1
+    path: Assets/Scenes/yourHouseNight.unity
+    guid: 84c2633f572050e4ba1191579888191c
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
