@@ -14,7 +14,15 @@ public class DoorInteraction : MonoBehaviour
     [SerializeField] private string destinationScene;
     [SerializeField, Min(0.01f)] private float fadeDuration = 0.5f;
 
-    private bool playerInside;
+    readonly InteractionPrompt prompt = new InteractionPrompt();
+
+    void OnDisable()
+    {
+        prompt.Clear();
+        playerInside = false;
+    }
+
+        private bool playerInside;
     private bool isOpen;
     private Quaternion targetRotation;
 
@@ -30,6 +38,7 @@ public class DoorInteraction : MonoBehaviour
             Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             isOpen = true;
+            prompt.Hide();
             GetComponent<Renderer>().enabled = false;
             if (!string.IsNullOrWhiteSpace(destinationScene))
                 StartCoroutine(FadeAndLoad());
@@ -76,12 +85,19 @@ public class DoorInteraction : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
+        {
             playerInside = true;
+            if (!isOpen && isActiveAndEnabled)
+                prompt.Show(string.IsNullOrWhiteSpace(destinationScene) ? "Open gate" : "Open door");
+        }
     }
 
     private void OnTriggerExit(Collider other)
     {
         if (other.CompareTag("Player"))
+        {
             playerInside = false;
+            prompt.Hide();
+        }
     }
 }

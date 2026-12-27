@@ -14,18 +14,33 @@ public class SleepInteraction : MonoBehaviour
     [Tooltip("Eye position above the right pillow, relative to SleepPoint in metres. X mirrors for the other pillow.")]
     [SerializeField] Vector3 pillowOffset = new Vector3(.43f, .26f, -.58f);
 
-    Rigidbody player;
+    readonly InteractionPrompt prompt = new InteractionPrompt();
+
+    void OnDisable()
+    {
+        prompt.Clear();
+        if (!sleeping) player = null;
+    }
+
+        Rigidbody player;
     bool sleeping;
 
     void OnTriggerEnter(Collider other)
     {
         if (other.attachedRigidbody && other.attachedRigidbody.CompareTag("Player"))
+        {
             player = other.attachedRigidbody;
+            if (!sleeping && isActiveAndEnabled) prompt.Show("Sleep");
+        }
     }
 
     void OnTriggerExit(Collider other)
     {
-        if (!sleeping && other.attachedRigidbody == player) player = null;
+        if (!sleeping && other.attachedRigidbody == player)
+        {
+            player = null;
+            prompt.Hide();
+        }
     }
 
     void Update()
@@ -42,6 +57,7 @@ public class SleepInteraction : MonoBehaviour
     IEnumerator Sleep()
     {
         sleeping = true;
+        prompt.Hide();
         var view = player.GetComponentInChildren<Camera>().transform;
         player.GetComponent<PlayerMovement>().enabled = false;
         view.GetComponent<CameraLook>().enabled = false;
