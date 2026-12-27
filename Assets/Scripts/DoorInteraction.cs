@@ -67,7 +67,10 @@ public class DoorInteraction : MonoBehaviour
 
         black.color = Color.black;
         yield return new WaitForEndOfFrame();
-        SceneManager.LoadSceneAsync(destinationScene, LoadSceneMode.Single);
+        string target = gameObject.scene.name == "yourHouseNight" && destinationScene == "RiyadhStreetNight1"
+            ? GameProgress.NightStreet
+            : destinationScene;
+        SceneManager.LoadSceneAsync(target, LoadSceneMode.Single);
     }
 
     private void OnTriggerEnter(Collider other)
