@@ -25322,6 +25322,7 @@ GameObject:
   - component: {fileID: 1784087675}
   - component: {fileID: 1784087674}
   - component: {fileID: 1784087673}
+  - component: {fileID: 1784087676}
   m_Layer: 0
   m_Name: Neighbor house indicator
   m_TagString: Untagged
@@ -25422,6 +25423,23 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1784087671}
   m_Mesh: {fileID: 4300000, guid: 979f5fc159705a544928da1c375c4615, type: 2}
+--- !u!114 &1784087676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1784087671}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cdf0f5f309c62a48b5a3319e5ce84ce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DoorInteraction
+  door: {fileID: 2110730493}
+  openAngle: -5
+  openSpeed: 10
+  destinationScene: NeighborHouse2
+  fadeDuration: 0.5
 --- !u!1 &1784321316
 GameObject:
   m_ObjectHideFlags: 0
@@ -29834,6 +29852,11 @@ Transform:
   - {fileID: 804832981}
   m_Father: {fileID: 522628361}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &2110730493 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1457222966218786947, guid: 9cb3e5890a71b33469544d0ae58d8a31, type: 3}
+  m_PrefabInstance: {fileID: 1032311463}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2118111148
 GameObject:
   m_ObjectHideFlags: 0

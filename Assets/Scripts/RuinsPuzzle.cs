@@ -22,7 +22,8 @@ public class RuinsPuzzle : MonoBehaviour
     RawImage avatar, fade;
     Text clock, notice, prompt;
     Canvas hud;
-    Light[] lamps;
+    [SerializeField] GameObject puzzleIndicator;
+    Light[] lamps = System.Array.Empty<Light>();
     bool inside, active, ending, won, grounded;
     float x, y, vy, scroll, left, buffer, grace, message, elapsed, finish, respawn;
     int lives, face = 1;
@@ -51,6 +52,7 @@ public class RuinsPuzzle : MonoBehaviour
         hud = new GameObject("Ruins HUD", typeof(Canvas)).GetComponent<Canvas>(); hud.renderMode = RenderMode.ScreenSpaceOverlay; hud.sortingOrder = 310;
         var scaler = hud.gameObject.AddComponent<CanvasScaler>(); scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize; scaler.referenceResolution = new Vector2(1280, 720); scaler.screenMatchMode = CanvasScaler.ScreenMatchMode.Expand;
         prompt = Label(hud.transform, "[ SPACE ]   Play", 0, 70, 340, 23); prompt.rectTransform.anchorMin = prompt.rectTransform.anchorMax = new Vector2(.5f, 0); prompt.rectTransform.pivot = new Vector2(.5f, 0); prompt.enabled = false;
+        if (puzzleIndicator) return;
         Vector3[] path = { new(-.79f, 4.12f, 9.84f), screen.position + new Vector3(0, .45f, .54f) };
         lamps = new Light[path.Length];
         for (int i = 0; i < path.Length; i++)
@@ -65,6 +67,7 @@ public class RuinsPuzzle : MonoBehaviour
     void OnTriggerExit(Collider c) { if (c.attachedRigidbody == player) inside = false; }
     void Enter()
     {
+        if (puzzleIndicator) puzzleIndicator.SetActive(false);
         active = true; foreach (var lamp in lamps) lamp.enabled = false; prompt.enabled = false;
         player.GetComponent<PlayerMovement>().enabled = false; player.GetComponentInChildren<CameraLook>().enabled = false;
         player.linearVelocity = Vector3.zero; player.isKinematic = true;
@@ -168,3 +171,4 @@ public class RuinsPuzzle : MonoBehaviour
         avatar.rectTransform.localScale = new Vector3(face, 1, 1);
     }
 }
+
