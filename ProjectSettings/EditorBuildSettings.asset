@@ -26,6 +26,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/yourHouseBad1.unity
     guid: dd5986fca88cc1748b586c5d6fd69f8e
+  - enabled: 1
+    path: Assets/Scenes/RiyadhStreetGood1.unity
+    guid: 77f037c89bf273c4ba5970dcdf09b88d
+  - enabled: 1
+    path: Assets/Scenes/RiyadhStreetBad1.unity
+    guid: 36590ec8847079f4481466bb2128b58f
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0
