@@ -1945,7 +1945,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11aa2ea26afef06406098f3850bcd32e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MorningGate
-  returnDelay: 12
+  returnDelay: 5
   gate: {fileID: 1811935092}
   exitPoint: {fileID: 441481545}
   gateEntry: {fileID: 2112115366}

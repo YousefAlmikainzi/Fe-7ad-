@@ -8943,6 +8943,7 @@ GameObject:
   m_Component:
   - component: {fileID: 531301391}
   - component: {fileID: 531301390}
+  - component: {fileID: 531301392}
   m_Layer: 0
   m_Name: Laptop puzzle area
   m_TagString: Untagged
@@ -8986,6 +8987,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &531301392
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 531301389}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b846fec075ac4b79b0263153a81931f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KnockPuzzle
+  startingLives: 3
+  seconds: 60
+  windows: {fileID: 2800000, guid: ee418179edf5c1e4bb3ece80cb4c8035, type: 3}
+  pane: {fileID: 2800000, guid: d19e7f3ac18d9ca4e98deb18c34d12ab, type: 3}
+  people: {fileID: 2800000, guid: b04a5131f013a414c983276b128d6827, type: 3}
+  bothSaved: {fileID: 2800000, guid: a273a521e4c48f6489999a2f69375fe0, type: 3}
+  firstSaved: {fileID: 2800000, guid: 1ce282c15b47cf34a999e08b71665dca, type: 3}
+  secondSaved: {fileID: 2800000, guid: 2b53681394016084d97bf9b654b10272, type: 3}
+  neitherSaved: {fileID: 2800000, guid: fed78088b642e624b94a542287a738b2, type: 3}
+  marker: {fileID: 319576371}
 --- !u!1 &531600811
 GameObject:
   m_ObjectHideFlags: 0
