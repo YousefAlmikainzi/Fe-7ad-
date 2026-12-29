@@ -54,6 +54,16 @@ public sealed class DemoAudio : MonoBehaviour
         if (mode != LoadSceneMode.Single) return;
         playingPuzzle = false;
         bool dark = scene.name.Contains("Night") || scene.name.StartsWith("NeighborHouse");
+        SelectTrack(dark);
+    }
+
+    public static void Ending(bool bothSaved)
+    {
+        if (current) current.SelectTrack(!bothSaved);
+    }
+
+    void SelectTrack(bool dark)
+    {
         target = dark ? night : day;
         level = dark ? nightVolume : dayVolume;
     }

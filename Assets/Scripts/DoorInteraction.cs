@@ -98,6 +98,9 @@ public class DoorInteraction : MonoBehaviour
         var art = new GameObject("Final morning", typeof(RawImage)).GetComponent<RawImage>();
         art.transform.SetParent(overlay, false);
         art.texture = GameProgress.Ending;
+        bool bothSaved = GameProgress.NightStreet != "RiyadhStreetNight2Bad"
+            && gameObject.scene.name == "yourHouseGood1";
+        DemoAudio.Ending(bothSaved);
         var fit = art.gameObject.AddComponent<AspectRatioFitter>();
         fit.aspectRatio = (float)art.texture.width / art.texture.height;
         fit.aspectMode = AspectRatioFitter.AspectMode.FitInParent;

@@ -5,6 +5,7 @@ using UnityEngine.InputSystem.LowLevel;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using System.Reflection;
+using System.Linq;
 
 [InitializeOnLoad]
 static class CheckKnock
@@ -100,6 +101,11 @@ static class CheckKnock
             case 9:
                 if(!GameObject.Find("Epilogue"))return;
                 if(scene!=morning||GameObject.Find("Final morning").GetComponent<RawImage>().texture!=expected){End("wrong display");return;}
+                var audio = Object.FindFirstObjectByType<DemoAudio>();
+                var music = audio.GetComponents<AudioSource>().Single(source => source.loop);
+                if (!music.isPlaying || music.clip != (route == 0 ? audio.day : audio.night))
+                { End("wrong ending music"); return; }
+                Debug.Log("Ending track " + music.clip.name);
                 Debug.Log("Knock test "+night+" -> "+scene+" -> "+expected.name);
                 SendSpace(true);break;
             case 10:
