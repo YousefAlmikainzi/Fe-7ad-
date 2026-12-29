@@ -38,6 +38,7 @@ public class DoorInteraction : MonoBehaviour
             Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
             isOpen = true;
+            DemoAudio.OpenDoor();
             prompt.Hide();
             GetComponent<Renderer>().enabled = false;
             if (!string.IsNullOrWhiteSpace(destinationScene))

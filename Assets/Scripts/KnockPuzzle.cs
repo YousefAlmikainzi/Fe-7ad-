@@ -14,7 +14,7 @@ public sealed class KnockPuzzle : MonoBehaviour
     Phase phase;
     readonly InteractionPrompt prompt = new();
     readonly int[] pattern = new int[5];
-    int lives, round, step, lit = -1;
+    int lastBeat, lives, round, step, lit = -1;
     float remaining, elapsed, glow;
     bool near, mistake, won, loading;
     GUIStyle label;
@@ -45,6 +45,7 @@ public sealed class KnockPuzzle : MonoBehaviour
         player.GetComponent<Rigidbody>().linearVelocity = Vector3.zero;
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
+        DemoAudio.BeginPuzzle();
         remaining = seconds;
         lives = startingLives;
         Watch(false);
@@ -57,6 +58,7 @@ public sealed class KnockPuzzle : MonoBehaviour
                 pattern[i] = Random.Range(0,4);
         phase = Phase.Watch;
         mistake = retry;
+        lastBeat = -1;
         step = 0;
         elapsed = -.95f;
     }
@@ -79,6 +81,7 @@ public sealed class KnockPuzzle : MonoBehaviour
 
     void Finish(bool success)
     {
+        DemoAudio.Result(success);
         phase = Phase.Result;
         elapsed = 0;
         won = success;
@@ -127,7 +130,15 @@ public sealed class KnockPuzzle : MonoBehaviour
             if (elapsed < 0) return;
             int beat = (int)(elapsed / .8f);
             if (beat >= round + 3) phase = Phase.Repeat;
-            else if (elapsed % .8f < .52f) lit = pattern[beat];
+            else if (elapsed % .8f < .52f)
+            {
+                lit = pattern[beat];
+                if (lastBeat != beat)
+                {
+                    lastBeat = beat;
+                    DemoAudio.Knock();
+                }
+            }
             return;
         }
         if (Mouse.current != null && Mouse.current.leftButton.wasPressedThisFrame)

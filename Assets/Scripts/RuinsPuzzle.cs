@@ -68,6 +68,7 @@ public class RuinsPuzzle : MonoBehaviour
     void Enter()
     {
         if (puzzleIndicator) puzzleIndicator.SetActive(false);
+        DemoAudio.BeginPuzzle();
         active = true; foreach (var lamp in lamps) lamp.enabled = false; prompt.enabled = false;
         player.GetComponent<PlayerMovement>().enabled = false; player.GetComponentInChildren<CameraLook>().enabled = false;
         player.linearVelocity = Vector3.zero; player.isKinematic = true;
@@ -109,6 +110,7 @@ public class RuinsPuzzle : MonoBehaviour
     }
     void Finish(bool success)
     {
+        DemoAudio.Result(success);
         ending = true; won = success; elapsed = 0; notice.enabled = true; notice.text = success ? "Door reached" : left <= 0 ? "Time up" : "No lives left"; notice.color = success ? Mint : Gold;
     }
     void Hurt()
@@ -171,4 +173,3 @@ public class RuinsPuzzle : MonoBehaviour
         avatar.rectTransform.localScale = new Vector3(face, 1, 1);
     }
 }
-
